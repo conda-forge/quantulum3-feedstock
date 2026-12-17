@@ -1,5 +1,5 @@
 {% set name = "quantulum3" %}
-{% set version = "0.11.1" %}
+{% set version = "0.12.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 40459b8919ff8e88912bd03ca077ae24be25ed450e24a6f26829bacba5f7f864
+  sha256: a778f10e9e42df8a7e550b135668cf7ed248c1fcdacafc88c6c2bb1ea0a6e56e
 
 build:
   noarch: python
